@@ -82,28 +82,6 @@ We are interested in using it to investigate:
 * Garment characteristics.
 * Potential challenges related to sorting and recycling.
 
-## Dataset Approval
-
-The datasets are currently being considered for the project and are **pending lecturer approval**.
-
-After approval, we will determine the final dataset combination, research question, and data-processing methodology.
-
-## Other Data Sources Considered
-
-During the initial project research, we also considered the following sources:
-
-* [European Environment Agency (EEA) Datahub](https://www.eea.europa.eu/en/datahub)
-* [FAOSTAT](https://www.fao.org/faostat/en/#home)
-* [1.5 Degree Lifestyles – Nordic climate attitudes and carbon footprints](https://zenodo.org/records/10656970)
-* [EXIOBASE](https://zenodo.org/records/15689391)
-* [Norwegian data portal](https://data.norge.no/nb)
-* [Geonorge](https://www.geonorge.no)
-* [Harmonized Fast-Fashion Garment-Variant Dataset](https://zenodo.org/records/20006389)
-* [OpenTextile-NIR Dataset](https://zenodo.org/records/18269172)
-* [Second-Hand Fashion Clothing Dataset](https://zenodo.org/records/12518734)
-
-These sources were considered during the dataset selection process but are not necessarily part of the final analysis.
-
 ## Important Dataset Requirement
 
 According to the project instructions, datasets from **Our World in Data** and **Eurostat** will not be used.
