@@ -91,7 +91,16 @@ The selected data should also provide sufficient opportunities for data cleaning
 
 ## Project Status
 
-**Current stage: Dataset selection and lecturer approval.**
+The project is currently in the initial planning stage.
+We are exploring potential datasets and refining the business idea.
+Dataset selection and approval are still pending.
+
+## Project Documentation
+
+Our shared document contains the initial business idea, sustainability
+problem, dataset discussions, and project planning.
+
+[Open the shared project document](https://docs.google.com/document/d/1DAfU1DNyG0wN1JSeJ7Y4w1kHfadWo6LkcvyU4nvoYVk/edit?tab=t.0)
 
 ## Repository Structure
 
