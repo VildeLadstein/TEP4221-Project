@@ -1,0 +1,81 @@
+Title of the dataset:,
+Nordic Textile Anatomy Dataset: Composition of Garments Available in the Nordic Retail Mass Market and Post-Consumer Textile Waste Market.,
+,
+Creators:,
+Heather Logan,
+Valentina Rossi,
+Kamilla Kastrup Hansen,
+Maggie Ziggie Søndergaard,
+Anders Damgaard,
+,
+Description:,
+"This database contains two separate datasets, each presenting data on the textile anatomy of garment samples from the post-industrial-pre consumer retail mass market (RMM) and the post-consumer textile waste market (PCTWM). Each dataset contains data on each garment’s fibre composition, finding presence, and layer presence, while the PCTWM dataset offers additional information on the composition of linings, the type of findings, and the placement of findings on the sampled garments. In sum, this data set offers insight into the textile anatomy of more than  5,000 garment samples from the Nordic Region in 2022 (RMM - DK and PCTWM - SE). Each sample may be analyzed individually, by category or fiber type, within each dataset. While comparisons can be made between datasets, please note the additional granularity in the PCTWM dataset. Each dataset can be found under the corresponding sheet name. Fibre names and numbers are reported in accordance with EU labeling guidelines [1], a table for your reference is available in the sheet ""EU_FIBRE"". Textile categories are defined following EU common nomenclature (CN) guidelines for imports and ex ports[2], a table of these groupings is provided in the sheet ""EU_CN"". This data is related to the research article [3]. ",
+,
+DOI: ,
+10.11583/DTU.24581700,
+,
+Keywords:,
+Textiles,
+Textile Recycling,
+Textile Recycling Disruptors,
+Textile Linings,
+Garment Composition ,
+Fibre Type,
+Clothing & Footwear,
+,
+Temporal coverage:,
+2022,
+,
+This database contains the following worksheets:,
+RMM_DK which contains the cleaned database for the retail mass market survey.,
+PCTWM_SE which contains the cleaned database for the post-consumer textiles waste market. ,
+EU_CN which contains the adopted nomenclature used for classifying garment categories in this database. ,
+EU_FIBRE which contains the fibre numbering and labeling system adopted for fibre declaration reporting in this database. ,
+,
+Explanation of variables RMM_DK:,
+Column,Description
+Textile Category,This column denotes the textile category of each sample. The textile categories are defined in Table 3 and adhere to EU CN Definitions for Imports and Exports of Textiles [12]. 
+"The following Columns occur in groups of 3, each with the following headings per fibre [Count]. There were at most 5 Fibre types found in this survey, therefore the [COUNT] occurs between numbers 1-5. ",
+Fiber ID [COUNT],Fibre ID is based on the name declared on the label and adheres to the numbering system utilized in the EU fibre label declaration guidelines [13]. See Table 4 for a full list.
+Fiber Name [COUNT],Fibre type is reported from the labels available on the sampled garments and adhere to the naming system utilized in the EU fibre label declaration guidelines [13]. See Table 4 for a full list. 
+Fiber %[COUNT],Percent each fibre contributes to the total garment composition as detailed on the fibre declaration and care label.
+The following columns occur as normal.,
+Total Findings,"Numeric. The number of findings such as zippers, rivets, buttons, trims, and embellishments present on the garment is denoted in this column. "
+Layer Presence,Boolean. The presence of a lining or additional layers is denoted in this column.
+Survey,This column details if the sampling was conducted during the first or second period.
+,
+Explanation of variables PCTWM_SE:,
+Column,Description
+Item ID,This column denotes the ID of the sampled item. 
+Sorting Status ,This column denotes if the sample was taken from the pre- or post-sorted bales.
+Bale Composition Label,"This column denotes the intended composition of the bale. Pre-sorted bales were “100% Mixed”, while post-sorted bales were either intended to be “90% cotton” (meaning 90% or greater) or “60% polyester” (meaning 60% or greater)."
+Article Color,"Each sample can only be one of the following colors: white, yellow, orange, red, purple, blue, green, grey, brown, black, multi-color pattern, or multi-color striped. "
+Article Category – EU CN,EU Common Nomenclature definition for product group [12]. See Table 3 for the full list. “Other” denotes items not included in Table 3.  
+Article Category General,"The general category grouping for each sample: accessories, adult, babies, children, or other. "
+Article Category Detail,"Details on the specific sample type. May be any of the following: Hats and Headwear; Small Accessories; Medium Accessories ; Denim Trousers; Trousers (woven); Shorts, Bermuda Shorts; Denim Shorts; Denim Dresses, Overalls, and Jumpsuits; Dresses; Shirts, Blouses (Woven); Lightweight Jackets; Sweaters (Knits) ; T-Shirts and Polos (knits) ; Denim Skirt; Bras and Lingerie; Shorts, Bermuda Shorts ; Household linen; Skirts ; Sports Trousers (knits); Homewear; Denim jackets; All bottoms; Socks and Hosiery; Clothes; Underwear and Accessories; Other; or Fabrics by the Meter"
+Fibre Label Presence ,"Denotes the presence and status of the label: Yes, a tag is present; No, there is no evidence of a fibre label; No, the tag has been removed; No, the printed label is worn; Yes, but the tag printing is too worn to read; or Yes, a printed label. "
+"The following Columns occur in groups of 3, each with the following headings per fibre [Count]. There were at most 5 Fibre types found in this survey, therefore the [COUNT] occurs between numbers 1-5.",
+Fiber ID[COUNT],Fibre ID is based on the name declared on the label and adheres to the numbering system utilized in the EU fibre label declaration guidelines [13]. See Table 4 for a full list.
+Fiber Name[COUNT],Fibre type is reported from the labels available on the sampled garments and adhere to the naming system utilized in the EU fibre label declaration guidelines [13]. See Table 4 for a full list. 
+Fiber %[COUNT],"Percent each fibre contributes to the total garment composition as detailed on the fibre declaration and care label. This column denotes the fibre composition as it was written on the label; if no label is present or the label is unreadable, this column is marked as “No Fibre Data.”"
+The following columns occur as normal.,
+Layers,Articles can be Mono or Multi-layered
+Layer Included in Label?,Indicates if the fibre content of the lining is declared on the label. This column may include: Yes; No; or No layer. 
+Findings and/or trims?,Boolean. Denotes if there are findings or trims present.
+The following 4 Columns denote the same data per Finding Type,
+Total [Finding Type] Present ,"Numeric. These columns denote the total number of finding types present on the article/garment. Finding types include metal, plastic, fabric, and other materials. "
+The following columns occur in groups of 17. This is LED by the detailed finding type and followed by the placement of that finding type.,
+[Finding Type]_[Detail],"These columns denote the finding general group: metal, plastic, fabric, or other, followed by an “_” and the detailed finding type: buckle, button, charm, eyelets, fastener, pearls wire, hook and eyelet/bar, rivet, snap buttons, zipper, designer’s label, elastic, embroidery, patch, exterior pocket (alternative fabric), inserts and adornments, string, leather, prints, or misc. The use of “N/A” indicates that the particular finding group and type is not present on the article/garment. "
+[Finding Type]_[Detail]_[Placement],"Boolean. Denotes where the [FINDING TYPE]_[DETAIL] is located in the article/garment. Articles/garments are split into four quadrants on both the front and four quadrants on the back, starting with Q1 in the upper left-hand side facing the surveyor and continuing clockwise. In addition, vertical folds, horizontal folds, sleeves, collars, and hems are considered their own areas. An illustration of this system is provided in Figure 3."
+,
+"Methods,  materials and software:",
+"Raw data was collected using Survey XACT and exported to Excel, where incomplete sample surveys were removed, and spelling errors corrected.",
+Excel was used to analyze and clean the collected data. ,
+,
+This database is published under the CC BY-NC 4.0 license.,
+"This license requires that reusers give credit to the creator. It allows reusers to distribute, remix, adapt, and build upon the material in any medium or format, for noncommercial purposes only.",
+,
+Works Referenced: ,
+"[1] European Environmental Commission, COUNCIL REGULATION (EEC) No 2658/87 of 23 July 1987 on the tariff and statistical nomenclature and on the Common Customs Tariff, 2023.  https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202302364.",
+"[2] REGULATION (EU) No 1007/2011 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 27 September 2011 on textile fibre names and related labelling and marking of the fibre composition of textile products and repealing Council Directive 73/44/EEC and Directives 96/73/EC and 2008/121/EC of the European Parliament and of the Council, 2018. https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A02011R1007-20180215.",
+"[3]Logan, H.M.; Rossi, V.; Kastrup, K.H.; Søndergaard, M.Z.; Damgaard, A. (Submitted). Assessing the Circularity Potential of Textile Flows for Future Markets: A Case Study of Textile Anatomy in the DK Textile Market. Sustainable Production and Consumption. Submitted.",
