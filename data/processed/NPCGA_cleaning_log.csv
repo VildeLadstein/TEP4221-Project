@@ -1,0 +1,39 @@
+no,step,issue,affected,action,kind
+1,Missing values,the file writes missing values as the text 'NaN' instead of empty cells,626125,Treated as missing in the working copy. This is the only placeholder text in the file. Not replaced by 0,automatic
+2,Garment ID,lower-case letter or '?' in the ID,5,Fixed in garment_id; original kept in garment_id_original,automatic
+3,Garment ID,"ID not in the pattern letter + 4 digits (A01000, A085, A094, A112, A24111)",5,Kept as written and flagged; the intended ID cannot be known (two obvious guesses would collide with existing IDs),unresolved
+4,Text values,spaces (also non-breaking) at the start or end of a value,5,Removed (only brand names were affected),automatic
+5,README codes,"product type, wearer, age, degree-of-wear, stream, collection coded",16464,Labels added from the README lists; codes kept next to them (no code was missing from the README),automatic
+6,README codes,sorted_as codes T_waste / Donation are not linked to the README streams in the README itself,16464,"Pairing T_waste = 'Textile waste not for reuse', Donation = 'Clothes and textile sorted for reuse' inferred from the code names",manual decision
+7,Manufacturing method,"combination of codes (for example 't, k')",158,Kept; one 0/1 flag per letter and a separate group 'Multiple codes (not documented)'. The README does not explain combinations,flag only
+8,Manufacturing method,missing value,3,Kept missing,automatic
+9,Colour,'multi-color striped' (data) vs 'Multi-color stripes' (README),742,Kept as written; flagged. It is the same category,flag only
+10,Count columns,"n_pearls_original: limit written as text (for example '>100', '5+')",21,Original kept; exact count in n_pearls (missing for a limit); n_pearls_is_limit = True,automatic
+11,Count columns,"n_other_extra_parts_original: limit written as text (for example '>100', '5+')",1,Original kept; exact count in n_other_extra_parts (missing for a limit); n_other_extra_parts_is_limit = True,automatic
+12,Count columns,"holes_in_total_original: limit written as text (for example '>100', '5+')",2,Original kept; exact count in holes_in_total (missing for a limit); holes_in_total_is_limit = True,automatic
+13,Number columns,"yes/no, count, year and weight columns read as text",23,"Converted to whole numbers (Int64). Nothing failed the checks. Missing values stay missing, none was replaced by 0",automatic
+14,Brand,capital letters ('TRUE') and spaces,2429,Lower case in brand; original kept in brand_original,automatic
+15,Brand,placeholder 'unknown' as brand name,6,Set to missing in brand; original kept,manual decision
+16,Brand,brand name present although Brand Source = 0,55,Kept and flagged (brand_name_with_source_0); the README does not explain the combination,unresolved
+17,Brand,"brand 'TRUE' (2 rows), probably a spreadsheet conversion",2,Kept and flagged,unresolved
+18,Made in,"'not declared' is a value, not a missing cell",5717,Kept as text; made_in_declared = False. Not treated as missing,automatic
+19,Made in,"codes that are regions or not current country codes (eu-27, eur, csk, skv)",50,Kept and flagged (made_in_unusual_code),flag only
+20,Label code,"codes such as '7,0729E+14' (spreadsheet conversion, digits lost)",4,Kept and flagged; the code cannot be restored,unresolved
+21,Production year,year and 'year present obvious' disagree,39,Kept and flagged (production_year_flag),unresolved
+22,Guess Year,README: attribute should not be used; codes n/o/u not explained,15773,Kept unchanged under a warning name; excluded from the EDA,flag only
+23,Cross-column check,print = 0 but 'print > 100 cm2' / 'all over printed' = 1,298,Kept and flagged (print_inconsistent),unresolved
+24,Cross-column check,holes in front larger than holes in total,58,Kept and flagged (holes_front_more_than_total),unresolved
+25,Cross-column check,age 'baby' vs product type 'infants' clothes disagree,227,Kept and flagged; both are real garment descriptions,flag only
+26,Duplicates,exact duplicate rows (all columns),0,"None found, nothing removed",automatic
+27,Duplicates,"garments with the same content as an earlier garment, ID ignored",127,"Kept (different IDs, can be real separate items) and marked (content_repeats_earlier_row, content_group_size)",flag only
+28,Fibre entry,"fibre name in a percentage cell, number in the next name cell (column shift)",1,Moved to the right cells in the clean columns; original text kept,manual decision
+29,Fibre percentages,"decimal comma in percentage text (for example '65,5')",68,Converted to numbers; text kept in *_pct_text,automatic
+30,Fibre names,"spelling variants listed in the README (acryl, polyamid, polyeurathane) or repeated (polypropylenee)",30,Standard spelling in *_name; original kept in *_name_original,automatic
+31,Fibre names,"probable single-garment typos (viscosen, model, woolm, elastaneultiester, acetane)",5,Standard spelling in *_name; original kept; garment flagged (fibre_name_manual_correction). Context checked one by one,manual decision
+32,Fibre names,"fibres not in the README list (metallic, metal, elastomultiester, glass fibre, yak, ...)",88,"Kept as written, not merged with other fibres",unresolved
+33,Fibre percentages,"layer total not 100, a gap in a layer, or a percentage of 0",1,"Flagged in composition_check, not corrected (cotton 0% as the only fibre)",unresolved
+34,Fibre information,no fibre name in any slot,4100,"Clean fibre columns left missing, fibre_data_available = False, garments kept. Reason not documented",unresolved
+35,Fibre information,number of layers / fibres reported differs from the fibre columns,1810,Source columns kept; flagged (reported_counts_disagree_with_fibre_data). The fibre columns are used for analysis,unresolved
+36,Fibre information,fibre data in layer 2-4 but none in layer 1,25,Kept and flagged,flag only
+37,Findings and trims,no total indicator and no placement columns in NPCGA,10,"Nothing to compare; group flags are derived from the count columns (metal, plastic, velcro, other trims)",automatic
+38,Findings and trims,count columns with missing cells (not recorded),10,Missing kept; never turned into 0. Groups are missing when nothing is positive and a column is not recorded,automatic
