@@ -1,106 +1,151 @@
-# TEP4221 Project – Circular Economy and Textiles
+# Circular Economy and Textiles
 
 ## Project Overview
 
 This project explores a business idea within sustainability and the circular economy, focusing on the textile and clothing industry.
 
-The main goal is to use real-world data and Python-based analysis to investigate an environmental problem and demonstrate why a proposed circular business solution could be relevant and environmentally beneficial.
+The main objective is to use real-world textile datasets and Python-based data analysis to investigate challenges related to post-consumer textile waste, garment composition, reuse, and fibre-to-fibre recycling.
 
-Our current focus is on textile waste, garment composition, textile reuse, and fibre-to-fibre recycling.
+By analysing garment characteristics and material composition, the project aims to identify patterns and potential opportunities that could support better textile sorting and pre-processing. The findings will be used to assess the relevance of a proposed circular business solution.
 
 ## Environmental Problem
 
-Textile waste is a challenge for the circular economy because garments can contain different fibres, blends, layers, and additional components.
+Textile waste is a challenge for the circular economy. Post-consumer garments can contain different fibre types, fibre blends, multiple material layers, and additional components such as buttons, zippers, and rivets.
 
-These characteristics can make sorting, reuse, and recycling more difficult.
+These characteristics can make the identification, sorting, reuse, and recycling of garments more difficult. In particular, mixed fibres and additional components may create challenges for processes that aim to recover textile materials.
 
-We want to investigate how the composition and characteristics of post-consumer garments could affect their potential for reuse and recycling.
-
-The analysis will help us understand where opportunities may exist for improving the circular use of textile materials.
+This project investigates how the composition and characteristics of post-consumer garments can be analysed to better understand these challenges and identify potential opportunities for more circular use of textile materials.
 
 ## Proposed Business Idea
 
 Our current business idea is a hypothetical **B2B textile pre-processing company**.
 
-The company would prepare post-consumer garments for further recycling by:
+The proposed company would provide services to businesses involved in textile collection, sorting, reuse, and recycling. Its role would be to prepare post-consumer garments and textile materials for further processing.
 
-* Identifying and analysing garment material composition.
-* Sorting garments according to their material characteristics.
-* Identifying potential recycling or reuse pathways.
-* Removing or separating components that may create barriers to recycling.
-* Preparing suitable textile materials for further fibre-to-fibre recycling.
+Potential services include:
 
-The company would operate as a B2B service, providing prepared textile materials or pre-processing services to other businesses involved in textile recycling or clothing production.
+- Identifying and analysing garment material composition.
+- Sorting garments according to their material characteristics.
+- Identifying potential reuse and recycling pathways.
+- Identifying components that may create barriers to further processing.
+- Removing or separating selected components where appropriate.
+- Preparing suitable textile materials for downstream recycling processes.
 
-The exact business model will be refined based on the results of the data analysis.
+The company would operate as a B2B service provider, offering pre-processing services or prepared textile materials to other companies in the textile recycling and clothing industries.
+
+This is a preliminary business concept. Its feasibility, target customers, services, and business model will be refined based on the data analysis and further research.
 
 ## Data and Python
 
-We will use datasets related to garment composition and post-consumer textiles to investigate the problem.
+The project uses three cleaned datasets related to garment composition and post-consumer textiles.
 
-Python will be used to:
+Python is used throughout the project for data preparation, exploration, and visualization. The main libraries include:
 
-* Explore the datasets and their structure.
-* Clean and process the data.
-* Standardize and analyse textile material categories.
-* Investigate fibre composition and garment characteristics.
-* Identify patterns related to textile reuse and recycling.
-* Create visualizations to communicate the findings.
-* Use the results to substantiate the relevance of the proposed business idea.
+- **pandas** – data loading, cleaning, transformation, and analysis.
+- **NumPy** – numerical operations and calculations.
+- **Matplotlib** – data visualization.
+- **openpyxl** – reading Excel files.
 
-The final research question and analysis approach will be defined after the datasets have been reviewed and approved.
+The analysis focuses on:
 
-## Current Datasets
+- Exploring dataset structures and data quality.
+- Cleaning and processing raw data.
+- Standardizing textile fibre names and material categories.
+- Investigating fibre composition and garment characteristics.
+- Exploring garment types, layers, and additional components.
+- Comparing selected characteristics between datasets.
+- Creating visualizations to communicate relevant patterns.
+- Using the findings to assess the relevance of the proposed business idea.
+
+The analysis is descriptive and exploratory. Dataset characteristics alone cannot establish whether a garment is technically recyclable, whether it will actually be recycled, or what environmental benefits a specific recycling process would achieve.
+
+## Datasets
+
+Three datasets are currently included in the project. Data from Our World in Data and Eurostat are not used, in accordance with the project instructions.
 
 ### 1. Nordic Textile Anatomy Database
 
 **Source:** DTU Data
 
-[Dataset – Nordic Textile Anatomy Database](https://data.dtu.dk/articles/dataset/Nordic_Textile_Anatomy_Database_Composition_of_Garments_Available_in_the_Nordic_Retail_Mass_Market_and_Post-Consumer_Textile_Waste_Market_/24581700)
+[Nordic Textile Anatomy Database – Composition of Garments Available in the Nordic Retail Mass Market and Post-Consumer Textile Waste](https://data.dtu.dk/articles/dataset/Nordic_Textile_Anatomy_Database_Composition_of_Garments_Available_in_the_Nordic_Retail_Mass_Market_and_Post-Consumer_Textile_Waste_Market_/24581700)
 
-The dataset contains information about garments available in the Nordic retail market and post-consumer textile waste.
+This database contains information about garments from the Nordic retail market and post-consumer textile waste.
 
-We are interested in using it to investigate:
+Two sheets are used in this project:
 
-* Fibre composition.
-* Single-fibre and blended garments.
-* Garment structure and components.
-* Material characteristics relevant to reuse and recycling.
+| Dataset | Description |
+|---|---|
+| `RMM_DK` | New garments from the Danish retail mass market, with fibre composition information obtained from garment labels. |
+| `PCTWM_SE` | Garments from Swedish post-consumer textile bales, covering pre-sorted and post-sorted material. |
 
-### 2. Norwegian Post-Consumer Garment Dataset
+The two datasets provide different perspectives on garment composition: new garments entering the market and garments collected after consumer use.
 
-**Source:** Zenodo
+### 2. Norwegian Post-Consumer Garment Dataset (NPCGA), Version 1.1
 
-[Dataset – Norwegian Post-Consumer Garment Data](https://zenodo.org/records/18821901)
+**Source:** Zenodo, version 1.1, published 1 June 2026.
 
-This dataset contains information about post-consumer clothing samples from donations and discarded clothing in Norway.
+[Norway post-consumer garment data and images: 16,464 clothing samples from donations and discards](https://doi.org/10.5281/zenodo.20440761)
 
-We are interested in using it to investigate:
+NPCGA contains information about 16,464 post-consumer garments collected in Norway. Version 1.1 provides cleaned and renamed column labels and documentation describing the variables and codes.
 
-* Material composition of discarded and donated garments.
-* Textile fibre types and combinations.
-* Garment characteristics.
-* Potential challenges related to sorting and recycling.
+The dataset includes information about:
 
-## Important Dataset Requirement
+- Product type and colour.
+- Degree of wear, using a scale from 1 to 5 (5 represents the best condition).
+- Up to four garment layers.
+- Up to 19 fibre slots per layer, including fibre names and percentages.
+- Counts of findings and trims, such as buttons, zippers, rivets, and similar components.
+- Collection areas, sites, and collection streams.
 
-According to the project instructions, datasets from **Our World in Data** and **Eurostat** will not be used.
+The dataset includes two collection streams: `Donation` and `T_waste`. Their counts and characteristics can be explored, but differences between streams should be interpreted carefully because collection sites and streams are not fully independent.
 
-The selected data should also provide sufficient opportunities for data cleaning, processing, and analysis rather than being treated as an already fully processed dataset.
+### Dataset Limitations
 
+The datasets have different collection methods, geographical contexts, and variable definitions. Therefore, comparisons between them must consider these differences.
 
-## Project Status
+These limitations are considered when interpreting the results and developing the business idea.
 
-The project is currently in the initial planning stage.
-We are exploring potential datasets and refining the business idea.
-Dataset selection and approval are still pending.
+## Data Cleaning and Traceability
 
-## Project Documentation
+The original raw datasets are preserved and are not modified by the cleaning notebooks.
 
-Our shared document contains the initial business idea, sustainability
-problem, dataset discussions, and project planning.
+Each cleaning notebook creates a processed dataset for subsequent analysis. Where applicable, original values are retained in corresponding `_original` columns to support traceability.
 
-[Open the shared project document](https://docs.google.com/document/d/1DAfU1DNyG0wN1JSeJ7Y4w1kHfadWo6LkcvyU4nvoYVk/edit?tab=t.0)
+The cleaning process also produces supporting files, such as cleaning logs and column maps, documenting transformations and changes made during processing.
+
+Processed datasets are stored separately from the original files:
+
+- `data/raw/` – original source files.
+- `data/processed/` – cleaned datasets and supporting cleaning outputs.
+
+This separation makes it possible to reproduce the analysis and trace how the original data was transformed.
+
+## Notebooks and Analysis Workflow
+
+The notebooks are organized by dataset and analysis stage. Run the cleaning notebook before its corresponding EDA notebook.
+
+| Notebook | Purpose | Main output |
+|---|---|---|
+| `01_RMM_Data_Cleaning.ipynb` | Clean the RMM_DK dataset | `RMM_DK_clean.csv` |
+| `02_RMM_EDA.ipynb` | Explore RMM_DK | Tables and figures |
+| `03_PCTWM_Data_Cleaning.ipynb` | Clean the PCTWM_SE dataset | `PCTWM_SE_clean.csv`, `PCTWM_SE_column_map.csv` |
+| `04_PCTWM_EDA.ipynb` | Explore PCTWM_SE | Tables and figures |
+| `05_RMM_vs_PCTWM_Comparison.ipynb` | Compare RMM_DK and PCTWM_SE | Comparison tables and figures |
+| `06_NPCGA_Data_Cleaning.ipynb` | Clean NPCGA version 1.1 | `NPCGA_clean.csv`, `NPCGA_cleaning_log.csv`, `NPCGA_column_map.csv` |
+| `07_NPCGA_EDA.ipynb` | Explore NPCGA version 1.1 | Tables and figures |
+
+The backup notebooks ending in `_backup_before_repair` are retained as reference copies and are not part of the main execution workflow.
+
+### How to Run the Notebooks
+
+1. Clone or download the repository.
+2. Install the required Python packages.
+3. Open the project folder in Jupyter Notebook or JupyterLab.
+4. Open the relevant notebook from the `scripts/` directory.
+5. Restart the kernel and select **Run All**.
+6. Run the cleaning notebook before running its corresponding EDA notebook.
+
+The notebooks use paths relative to the project directory, so they should be executed from within the project structure.
 
 ## Repository Structure
 
@@ -108,17 +153,93 @@ problem, dataset discussions, and project planning.
 TEP4221-Project/
 │
 ├── README.md
-├── docs/
-├── data/
-├── scripts/
-├── requirements.txt
-└── .gitignore
+├── .gitignore
+│
+├───data
+│   ├───processed
+│   │       NPCGA_clean.csv
+│   │       NPCGA_cleaning_log.csv
+│   │       NPCGA_column_map.csv
+│   │       PCTWM_SE_clean.csv
+│   │       PCTWM_SE_column_map.csv
+│   │       RMM_DK_clean.csv
+│   │       
+│   └───raw
+│       ├───nordic_textile_anatomy
+│       │       Nordic_TextileAnatomy_DB.xlsx
+│       │       Nordic_TextileAnatomy_DB_EU_CN.csv
+│       │       Nordic_TextileAnatomy_DB_PCTWM_SE.csv
+│       │       Nordic_TextileAnatomy_DB_readme.csv
+│       │       
+│       └───npcga
+│               NPCGA_datatable_1.1.csv
+│               
+├───docs
+│   │   our_business_plan.pdf
+│   │   
+│   ├───nordic_textile_anatomy
+│   │       Nordic_TextileAnatomy_DB.xlsx
+│   │       Nordic_TextileAnatomy_DB_EU_CN.csv
+│   │       Nordic_TextileAnatomy_DB_readme.csv
+│   │       
+│   └───npcga
+│           README_for_datatable.pdf
+│           
+└───scripts
+    ├───comparison
+    │       05_RMM_vs_PCTWM_Comparison.ipynb
+    │       
+    ├───npcga
+    │       06.1_NPCGA_Data_Cleaning_backup_before_repair.ipynb
+    │       06_NPCGA_Data_Cleaning.ipynb
+    │       07.1_NPCGA_EDA_backup_before_repair.ipynb
+    │       07_NPCGA_EDA.ipynb
+    │       
+    ├───pctwm
+    │       03.1_PCTWM_Data_Cleaning_backup_before_repair.ipynb
+    │       03_PCTWM_Data_Cleaning.ipynb
+    │       04.1_PCTWM_EDA_backup_before_repair.ipynb
+    │       04_PCTWM_EDA.ipynb
+    │       
+    └───rmm
+            01.1_RMM_Data_Cleaning_backup_before_repair.ipynb
+            01_RMM_Data_Cleaning.ipynb
+            02.1_RMM_EDA_backup_before_repair.ipynb
+            02_RMM_EDA.ipynb
 ```
 
-### Folder Description
+## Folder Description
 
-* `docs/` – Project documentation, notes, and dataset information.
-* `data/` – Original and processed datasets.
-* `scripts/` – Python scripts for data processing and analysis.
-* `requirements.txt` – Python dependencies.
-* `.gitignore` – Files and folders excluded from version control.
+| Folder | Description |
+|---|---|
+| `data/raw/` | Original datasets obtained from their sources. These files are not modified by the notebooks. |
+| `data/processed/` | Cleaned datasets, column maps, and cleaning logs generated by the cleaning notebooks. |
+| `docs/` | business plan, and dataset documentation. |
+| `scripts/rmm/` | Cleaning and EDA notebooks for RMM_DK. |
+| `scripts/pctwm/` | Cleaning and EDA notebooks for PCTWM_SE. |
+| `scripts/npcga/` | Cleaning and EDA notebooks for NPCGA. |
+| `scripts/comparison/` | Notebooks comparing datasets. |
+
+## Setup
+
+The project uses Python 3.
+
+Install the required packages using:
+
+```bash
+pip install -r requirements.txt
+```
+
+The main dependencies are:
+
+- `pandas`
+- `numpy`
+- `matplotlib`
+- `openpyxl`
+- `jupyter`
+
+If the environment has not been configured using `requirements.txt`, the packages can also be installed directly:
+
+```bash
+pip install pandas numpy matplotlib openpyxl jupyter
+```
