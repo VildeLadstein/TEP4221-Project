@@ -134,7 +134,16 @@ The notebooks are organized by dataset and analysis stage. Run the cleaning note
 | `06_NPCGA_Data_Cleaning.ipynb` | Clean NPCGA version 1.1 | `NPCGA_clean.csv`, `NPCGA_cleaning_log.csv`, `NPCGA_column_map.csv` |
 | `07_NPCGA_EDA.ipynb` | Explore NPCGA version 1.1 | Tables and figures |
 
-The backup notebooks ending in `_backup_before_repair` are retained as reference copies and are not part of the main execution workflow.
+### Draft and Final Notebooks
+
+The project contains two types of notebooks:
+
+- **Draft notebooks** ( `DRAFT` in the filename) are used for experimentation, testing ideas, trying different approaches, and fixing errors. They may contain incomplete code or temporary changes and are not intended to be part of the main execution workflow.
+- **Final notebooks** are the clean, reviewed versions. They use the main numbered filenames (`01`, `02`, and etc.) and contain the finalized code used for the project's data cleaning and analysis.
+
+**Which notebooks should you use?**
+
+Use the main numbered notebooks when following the project workflow. Draft notebooks are kept for development and reference purposes.
 
 ### How to Run the Notebooks
 
